@@ -1,0 +1,28 @@
+# To create the environment, run:
+# conda env create -f environment.yml
+
+# To activate the environment, run:
+# conda activate bifrost-genome-reconstruction
+
+name: bifrost-genome-reconstruction
+
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - c-compiler
+  - cxx-compiler
+  - cmake
+  - make
+  - zlib
+  - python=3.9
+  - pandas
+  - numpy
+  - biopython
+  - pygenomeviz
+  - tabulate
+  - fastani
+  - mummer
+  - minimap2

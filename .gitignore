@@ -1,0 +1,12 @@
+.vscode/settings.json
+.DS_Store
+bifrost
+bifrost_build
+quast
+build
+analyse
+scripts/result*
+scripts/mummer
+scripts/minimap2
+testdata/yersinia
+old_build
